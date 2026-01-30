@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Моя первая игра</title>
+    <style>
+        body { text-align: center; font-family: Arial; margin-top: 50px; }
+        button { font-size: 24px; padding: 10px 20px; }
+        h1 { color: darkgreen; }
+    </style>
+</head>
+<body>
+    <h1>Счёт: <span id="score">0</span></h1>
+    <button onclick="addScore()">нажми если мама лучшая</button>
+
+    <script>
+        let score = 0;
+        function addScore() {
+            score++;
+            document.getElementById('score').innerText = score;
+        }
+    </script>
+</body>
+</html>
